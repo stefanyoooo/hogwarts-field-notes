@@ -20,7 +20,7 @@
     "魔法與課程": 4,
     "人物與靈體": 3,
     "植物": 2,
-    "未分類": 100
+    "未分類": 104
   },
   "entries": [
     {
@@ -2514,6 +2514,59 @@
       "excerpt": "Hogwarts 嘅幽靈可以穿過實物，通常卻無法搬動身邊嘅東西。畀佢穿過身體，感覺好似突然淋咗一身冰水。對佢哋而言暢通無阻嘅捷徑，對活人可能只係一道石牆。",
       "urls": [
         "https://www.hp-lexicon.org/creature/non-corporeal/ghost/"
+      ]
+    },
+    {
+      "id": "card-63c7fdb0c9a9fac4fb112572",
+      "name": "掟出花園，唔代表佢搬咗屋",
+      "originalTitle": "研究卡｜掟出花園，唔代表佢搬咗屋",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜掟出花園，唔代表佢搬咗屋**\n\n**呢個設定：**\n巫師花園會有薯仔頭模樣嘅地精（Gnome）滋擾。傳統清除方法係捉住佢哋轉圈，轉暈再掟出圍欄，想令佢哋搵唔返舊洞；但地精可能轉頭又鑽返入嚟。清走眼前嘅麻煩，同解決問題，原來係兩回事。\n\n**你可以咁描述：**\n「籬笆外啱啱傳來一聲落地響，另一邊已經有個薯仔頭探入嚟。佢拍拍身上泥土，直行返去你鞋邊個洞。」\n\n**拋畀玩家：**\n團用改編：低年級學生要喺下午種植課前清好一塊苗圃。大家可以照傳統方法趕走地精，快，但要有人守住入口；亦可以先護住幼苗，再觀察佢哋點樣出入，嘗試改設屏障，慢啲，卻可能少啲反覆。仲有冇唔使不停掟佢哋嘅做法？\n\n來源：[Harry Potter Lexicon｜De-Gnoming the Garden](https://www.hp-lexicon.org/thing/de-gnoming-the-garden/)",
+      "excerpt": "巫師花園會有薯仔頭模樣嘅地精（Gnome）滋擾。傳統清除方法係捉住佢哋轉圈，轉暈再掟出圍欄，想令佢哋搵唔返舊洞；但地精可能轉頭又鑽返入嚟。清走眼前嘅麻煩，同解決問題，原來係兩回事。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/de-gnoming-the-garden/"
+      ]
+    },
+    {
+      "id": "card-cfa32c51615acfa7c5923fe5",
+      "name": "外面兩個位，入面幾間房",
+      "originalTitle": "研究卡｜外面兩個位，入面幾間房",
+      "primaryType": "未分類",
+      "tags": [
+        "私隱"
+      ],
+      "fullText": "**研究卡｜外面兩個位，入面幾間房**\n\n**呢個設定：**\n無痕伸展咒（Undetectable Extension Charm）可以擴大物件內部，外形卻保持不變。一頂外觀寒酸嘅雙人帳篷，入面可以有睡房、廚房同浴室。魔法部限制呢類魔法嘅用途，但容許擴大家庭帳篷同旅行箱。\n\n**你可以咁描述：**\n「你彎腰鑽過濕漉漉嘅帳門，直起身，面前竟然有條鋪住地氈嘅走廊。外面同學仲問緊：『入面坐唔坐得落四個？』」\n\n**拋畀玩家：**\n團用改編：低年級學生喺校內露營，驟雨迫近，借返嚟嘅大帳篷足夠收留所有人，但主人唔想陌生人入睡房；大家可以協商只開放公共空間，快啲避雨但要維持秩序，亦可以分頭搭普通雨棚，保留私隱卻要冒雨趕工——或者提出另一個大家肯接受嘅安排。\n\n來源：[Harry Potter Lexicon｜Undetectable Extension Charm](https://www.hp-lexicon.org/magic/extension-charm-undetectable/)",
+      "excerpt": "無痕伸展咒（Undetectable Extension Charm）可以擴大物件內部，外形卻保持不變。一頂外觀寒酸嘅雙人帳篷，入面可以有睡房、廚房同浴室。魔法部限制呢類魔法嘅用途，但容許擴大家庭帳篷同旅行箱。",
+      "urls": [
+        "https://www.hp-lexicon.org/magic/extension-charm-undetectable/"
+      ]
+    },
+    {
+      "id": "card-83fa178631482f8af989c44a",
+      "name": "朱古力食完，交易先開始",
+      "originalTitle": "研究卡｜朱古力食完，交易先開始",
+      "primaryType": "未分類",
+      "tags": [
+        "功課",
+        "信任"
+      ],
+      "fullText": "**研究卡｜朱古力食完，交易先開始**\n\n**呢個設定：**\n朱古力蛙每包附有一張著名巫師卡，Hogwarts 學生會收藏、交換，連公共休息室告示板都有徵卡啟事。卡片亦載有人物資料：零食包裝入面，原來藏住一小塊魔法歷史。\n\n**你可以咁描述：**\n「長櫈上攤滿卡片，朱古力碎黐住袍袖。一個同學逐張點算，忽然用手掌蓋住其中一張：『其他可以換，呢張唔得。』」\n\n**拋畀玩家：**\n團用改編：你哋想借一張卡查歷史功課，持有人卻堅持用佢缺少嘅卡交換；可以四圍問人串成連環交易，識到新朋友但花時間，亦可以提出只抄資料、唔取走卡片，保住收藏卻要先取得信任——或者另搵資料，唔接受佢嘅條件。\n\n來源：[Harry Potter Lexicon｜Chocolate Frog cards](https://www.hp-lexicon.org/thing/chocolate-frog-cards)",
+      "excerpt": "朱古力蛙每包附有一張著名巫師卡，Hogwarts 學生會收藏、交換，連公共休息室告示板都有徵卡啟事。卡片亦載有人物資料：零食包裝入面，原來藏住一小塊魔法歷史。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/chocolate-frog-cards"
+      ]
+    },
+    {
+      "id": "card-c517c2f29c3250630ee7fad7",
+      "name": "寶石喺背，火卻向後噴",
+      "originalTitle": "研究卡｜寶石喺背，火卻向後噴",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜寶石喺背，火卻向後噴**\n\n**呢個設定：**\nFire Crab（火蟹）個樣似龜，背殼鑲滿寶石，受威脅時會由屁股噴火。佢原產斐濟，當地有保護區；但仍有不擇手段嘅巫師覬覦佢個殼，攞嚟做魔藥鑊。望落值錢，對佢反而係危險。\n\n**你可以咁描述：**\n「木箱底傳出爪尖刮擦聲。一隻寶石斑斕嘅『龜』慢慢轉身，將尾部對住圍觀學生；箱邊散落嘅乾草冒起一縷煙。」\n\n**拋畀玩家：**\n團用改編：送往校內暫養嘅火蟹撞鬆箱蓋，旁邊堆住學生行李。你哋可以先疏散人群、移開易燃物，容許佢暫時自由活動；亦可以用空箱圍出通道，引佢入安全角落，但要有人近距離擺位——或者另諗一個唔使捉住佢嘅辦法。\n\n來源：[Harry Potter Lexicon｜Fire Crab](https://www.hp-lexicon.org/creature/reptiles-and-amphibians/fire-crab/)",
+      "excerpt": "Fire Crab（火蟹）個樣似龜，背殼鑲滿寶石，受威脅時會由屁股噴火。佢原產斐濟，當地有保護區；但仍有不擇手段嘅巫師覬覦佢個殼，攞嚟做魔藥鑊。望落值錢，對佢反而係危險。",
+      "urls": [
+        "https://www.hp-lexicon.org/creature/reptiles-and-amphibians/fire-crab/"
       ]
     }
   ]
