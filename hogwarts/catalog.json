@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-30",
   "editorialNote": "主分類依每張研究卡的焦點，每張只設一個；次標籤可多選。危險、違禁物品同禁忌／黑魔法並不等同。所有「你可以咁描述」「拋畀玩家」「團用改編」均為原研究卡的創作／DM 建議，唔係官方情節或 D&D 官方規則；此頁冇新增規則。蟾蜍依生物主題歸入魔法生物，唔代表每隻蟾蜍都有魔法；Horklump 依原文歸生物而唔係植物。",
   "categories": [
     "物件",
@@ -13,14 +13,14 @@
     "未分類"
   ],
   "categoryCounts": {
-    "物件": 35,
+    "物件": 36,
     "校園規則": 5,
     "魔法生物": 23,
     "地點與課室": 3,
     "魔法與課程": 4,
     "人物與靈體": 3,
     "植物": 2,
-    "未分類": 104
+    "未分類": 108
   },
   "entries": [
     {
@@ -2567,6 +2567,69 @@
       "excerpt": "Fire Crab（火蟹）個樣似龜，背殼鑲滿寶石，受威脅時會由屁股噴火。佢原產斐濟，當地有保護區；但仍有不擇手段嘅巫師覬覦佢個殼，攞嚟做魔藥鑊。望落值錢，對佢反而係危險。",
       "urls": [
         "https://www.hp-lexicon.org/creature/reptiles-and-amphibians/fire-crab/"
+      ]
+    },
+    {
+      "id": "card-7e694ce3a3cf8fdbbecdd60b",
+      "name": "一道繩，隔開兩種借書規矩",
+      "originalTitle": "研究卡｜一道繩，隔開兩種借書規矩",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜一道繩，隔開兩種借書規矩**\n\n**呢個設定：**\nHogwarts 圖書館嘅 Restricted Section（禁書區）喺最入面，同普通書架之間只隔住一道繩。入面收藏咗高年級先會用到嘅黑魔法書；想入去查閱，要有老師簽名嘅字條。繩唔高，但跨得過同准唔准過，係兩回事。\n\n**你可以咁描述：**\n「兩排書架之間橫住一道繩。你踮高少少，就睇到後面嗰本書嘅書脊；管理員聽見腳步聲，抬起頭，將手上嗰頁壓平。」\n\n**拋畀玩家：**\n團用改編：低年級同學為展覽抄咗個古老符號，布展前先發現圖說可能寫錯，而原圖收喺禁書區。你哋可以帶住草稿去搵老師簽名，有機會對返原圖，但可能趕唔切第一輪布展；亦可以留喺普通書架搵其他例子，準時展出，但將未肯定嘅部分留白。唔一定要入禁書區，先交得出一份誠實嘅展品。\n\n來源：[Harry Potter Lexicon｜Restricted Section](https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-fourth-floor/library/restricted-section/)",
+      "excerpt": "Hogwarts 圖書館嘅 Restricted Section（禁書區）喺最入面，同普通書架之間只隔住一道繩。入面收藏咗高年級先會用到嘅黑魔法書；想入去查閱，要有老師簽名嘅字條。繩唔高，但跨得過同准唔准過，係兩回事。",
+      "urls": [
+        "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-fourth-floor/library/restricted-section/"
+      ]
+    },
+    {
+      "id": "card-3cc15cc8a8eb6c4c13360769",
+      "name": "獎盃刻得低一個名，記唔低成隊人",
+      "originalTitle": "研究卡｜獎盃刻得低一個名，記唔低成隊人",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜獎盃刻得低一個名，記唔低成隊人**\n\n**呢個設定：**\nHogwarts 嘅獎盃室用水晶櫃收藏歷年嘅獎盃、盾牌、獎牌同雕像。除咗望住一排排金銀器，仲可以喺度搵到歷屆男女學生會主席嘅名單。\n\n**你可以咁描述：**\n「斜陽照入水晶櫃，一面銀盾將光反射到對面牆。你行近先睇清楚：盾面刻住一個名，底下仲有一大片留白。」\n\n**拋畀玩家：**\n團用改編：幾個一年級生幫手準備校友日展覽，發現一面舊盾只刻住隊長個名，但有位返嚟睇展覽嘅校友話，當年成隊人都有份攞獎。開門前，你哋可以請校友帶住大家認舊合照，即場補一張名牌，不過可能仲有名未認得出；亦可以照展出舊盾，喺旁邊放張徵集卡，等其他隊員補返自己嘅名字同故事，但今日第一批訪客未必睇到完整名單。\n\n來源：[Harry Potter Lexicon｜Trophy Room](https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-third-floor/trophy-room/)",
+      "excerpt": "Hogwarts 嘅獎盃室用水晶櫃收藏歷年嘅獎盃、盾牌、獎牌同雕像。除咗望住一排排金銀器，仲可以喺度搵到歷屆男女學生會主席嘅名單。",
+      "urls": [
+        "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-third-floor/trophy-room/"
+      ]
+    },
+    {
+      "id": "card-8dbf5bf795a43389559d44f8",
+      "name": "條蟲冇郁，可能先係好消息",
+      "originalTitle": "研究卡｜條蟲冇郁，可能先係好消息",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜條蟲冇郁，可能先係好消息**\n\n**呢個設定：**\nFlobberworm 係一種冇牙嘅啡色魔法蠕蟲，長約十吋，鍾意住喺濕漉漉嘅坑渠，最愛食生菜。佢平時唔多郁，亦唔鍾意畀人打擾；不過佢分泌嘅黏液，有時會用嚟將魔藥調稠。\n\n**你可以咁描述：**\n「濕泥上伏住一條啡色粗蟲，靜到似截樹根。你蹲低望多陣，先見到生菜邊少咗一小角，泥面多咗一道亮晶晶嘅痕。」\n\n**拋畀玩家：**\n團用改編：一年級生借咗一盤 Flobberworms 做魔藥示範，開場前，隔籬組想敲敲盤邊，等觀眾睇得出啲蟲係活嘅。你哋可以請大家輪流蹲低，對照菜葉缺口同泥上黏痕，親眼搵證據，但後排要等耐啲；亦可以將蟲盤搬返陰涼處，用預先收集嘅黏液即場調稠魔藥，個個都睇得清楚，只係今次未必見到條蟲食嘢。\n\n來源：[Harry Potter Lexicon｜Flobberworms](https://www.hp-lexicon.org/creature/worms-and-worm-like-creatures/flobberworm/)",
+      "excerpt": "Flobberworm 係一種冇牙嘅啡色魔法蠕蟲，長約十吋，鍾意住喺濕漉漉嘅坑渠，最愛食生菜。佢平時唔多郁，亦唔鍾意畀人打擾；不過佢分泌嘅黏液，有時會用嚟將魔藥調稠。",
+      "urls": [
+        "https://www.hp-lexicon.org/creature/worms-and-worm-like-creatures/flobberworm/"
+      ]
+    },
+    {
+      "id": "card-c8121f466ee68f7d4031f84b",
+      "name": "成百個水龍頭，邊個仲開緊？",
+      "originalTitle": "研究卡｜成百個水龍頭，邊個仲開緊？",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜成百個水龍頭，邊個仲開緊？**\n\n**呢個設定：** Hogwarts 五樓嘅級長浴室要講口令先入得。入面個白大理石浴缸大到似泳池，仲有跳水板。池邊有大約一百個水龍頭，掣上鑲住唔同顏色嘅寶石；每個除咗出水，仲會放出唔同款嘅泡泡。\n\n**你可以咁描述：**「門一開，暖霧就撲上你塊面。池邊一排寶石喺燭光下閃緊，泡泡底傳嚟一下好細聲嘅『滴』，隔一陣又一下。」\n\n**拋畀玩家：** 團用改編：一位級長請你哋入嚟幫手，有個水龍頭關唔實，泡泡已經漫到門邊。你哋可以用毛巾擋住門縫，再沿住池邊聽滴水聲、睇邊度仲冒新泡；搵到就只停嗰個掣，浴室今晚照用。亦可以即刻請級長關總掣，保住走廊唔濕，但今晚要暫停開放，等泡散先再搵漏水嗰個。\n\n來源：[Harry Potter Lexicon｜級長浴室](https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-fifth-floor/prefects-bathroom/)",
+      "excerpt": "Hogwarts 五樓嘅級長浴室要講口令先入得。入面個白大理石浴缸大到似泳池，仲有跳水板。池邊有大約一百個水龍頭，掣上鑲住唔同顏色嘅寶石；每個除咗出水，仲會放出唔同款嘅泡泡。",
+      "urls": [
+        "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-fifth-floor/prefects-bathroom/"
+      ]
+    },
+    {
+      "id": "card-8d8e2fe503019f26163077f4",
+      "name": "入試場，連支筆都有規矩",
+      "originalTitle": "研究卡｜入試場，連支筆都有規矩",
+      "primaryType": "物件",
+      "tags": [
+        "私隱",
+        "考試"
+      ],
+      "fullText": "**研究卡｜入試場，連支筆都有規矩**\n\n**呢個設定：** Hogwarts 考試前，校方會喺試卷同羽毛筆上施防作弊咒。識自動答題嘅羽毛筆固然唔准帶入場，連會自行改錯嘅墨水都唔得：平時幫你執字嘅小工具，入到試場就要收起。\n\n**你可以咁描述：**「試場靜到聽得見筆尖刮過羊皮紙。一個同學喺紙角寫低自己個名，望住寫錯嗰個字等咗一陣，先醒起今日唔會有墨水幫佢改。」\n\n**拋畀玩家：** 團用改編：一年級模擬試就嚟開始，隔籬位同學先發現自己帶錯墨水，而佢好怕畀人以為想出術。你哋可以陪佢私下向監考老師換墨，保住佢嘅私隱，但要趁派卷前搵到老師；亦可以提議全班一齊檢查文具，順便幫其他帶錯嘢嘅人，代價係少幾分鐘熱身。\n\n來源：[Harry Potter Lexicon｜防作弊咒](https://www.hp-lexicon.org/magic/anti-cheating-spellcharms/)",
+      "excerpt": "Hogwarts 考試前，校方會喺試卷同羽毛筆上施防作弊咒。識自動答題嘅羽毛筆固然唔准帶入場，連會自行改錯嘅墨水都唔得：平時幫你執字嘅小工具，入到試場就要收起。",
+      "urls": [
+        "https://www.hp-lexicon.org/magic/anti-cheating-spellcharms/"
       ]
     }
   ]
