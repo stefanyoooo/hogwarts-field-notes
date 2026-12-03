@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-04",
   "editorialNote": "主分類依每張研究卡的焦點，每張只設一個；次標籤可多選。危險、違禁物品同禁忌／黑魔法並不等同。所有「你可以咁描述」「拋畀玩家」「團用改編」均為原研究卡的創作／DM 建議，唔係官方情節或 D&D 官方規則；此頁冇新增規則。蟾蜍依生物主題歸入魔法生物，唔代表每隻蟾蜍都有魔法；Horklump 依原文歸生物而唔係植物。",
   "categories": [
     "物件",
@@ -20,7 +20,7 @@
     "魔法與課程": 4,
     "人物與靈體": 3,
     "植物": 2,
-    "未分類": 122
+    "未分類": 129
   },
   "entries": [
     {
@@ -2814,6 +2814,92 @@
       "excerpt": "用 Everlasting Ink（不褪色墨水）寫低嘅字，唔會因為年月而褪色。普通墨水寫嘅留言可能淡到睇唔清，但同一塊牌上用呢種墨水寫嘅字，隔咗好多年仍然讀得到。",
       "urls": [
         "https://www.hp-lexicon.org/thing/everlasting-ink/"
+      ]
+    },
+    {
+      "id": "card-1e98af79985e4df3adededd6",
+      "name": "書架明明吉嘅，點解塞唔入？",
+      "originalTitle": "研究卡｜書架明明吉嘅，點解塞唔入？",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜書架明明吉嘅，點解塞唔入？**\n\n**呢個設定：** Flourish and Blotts（麗痕書店）入過一批《Invisible Book of Invisibility》（隱形術隱形書），結果一本都搵唔返，蝕咗唔少錢。識隱形嘅書，最難嘅原來唔係賣，而係點貨。\n\n**你可以咁描述：**「你將課本推入書架個空位，推到一半就『篤』一聲頂住。伸手一摸，指尖掃過一疊睇唔見嘅紙邊，仲勾到一條書籤絲帶。」\n\n**拋畀玩家：** 團用改編：開學頭一晚，你哋幫手派二手課本，先發現幾本隱形書混咗入去，有同學已經拎住書袋返宿舍。你哋可以暫停派書，用絲帶逐本綁好再點數，代價係排隊嘅同學要再等；亦可以照派已核對嘅課本，搵已離開嘅同學自願返嚟對一對書袋，但未必趕得切喺宿舍熄燈前搵齊。\n\n來源：[Harry Potter Lexicon｜Invisible Book of Invisibility](https://www.hp-lexicon.org/thing/book-list/)",
+      "excerpt": "Flourish and Blotts（麗痕書店）入過一批《Invisible Book of Invisibility》（隱形術隱形書），結果一本都搵唔返，蝕咗唔少錢。識隱形嘅書，最難嘅原來唔係賣，而係點貨。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/book-list/"
+      ]
+    },
+    {
+      "id": "card-a9e3e46dc9ab52454d8e9713",
+      "name": "蝸牛轉咗色，草地留低一條枯線",
+      "originalTitle": "研究卡｜蝸牛轉咗色，草地留低一條枯線",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜蝸牛轉咗色，草地留低一條枯線**\n\n**呢個設定：** Streeler 係一種每隔一個鐘就會變色嘅巨型蝸牛，有巫師會養嚟做寵物。佢爬過之後會留低一道有毒嘅黏液，沿途嘅草木都會枯萎。就算一時認唔出佢變咗咩色，低頭睇條枯線都追得返。\n\n**你可以咁描述：**「嗰個原本紫色嘅殼，沿住螺紋慢慢泛出橙光。佢身後一條銀亮嘅濕痕仲未乾，兩棵三葉草已經捲埋晒。」\n\n**拋畀玩家：** 團用改編：學校搞戶外展覽，一隻借返嚟展出嘅 Streeler 爬出圍欄，正朝住低年級種咗成學期嘅花壇去。你哋可以搬展板喺草地上砌條路，將佢引返入箱，但另一組會即刻冇板掛作品；亦可以叫同學一齊搬走盆栽，保住啲花同展板，但留喺原地嘅草坪會多一條枯痕。\n\n來源：[Harry Potter Lexicon｜Streeler](https://www.hp-lexicon.org/creature/worms-and-worm-like-creatures/streeler/)",
+      "excerpt": "Streeler 係一種每隔一個鐘就會變色嘅巨型蝸牛，有巫師會養嚟做寵物。佢爬過之後會留低一道有毒嘅黏液，沿途嘅草木都會枯萎。就算一時認唔出佢變咗咩色，低頭睇條枯線都追得返。",
+      "urls": [
+        "https://www.hp-lexicon.org/creature/worms-and-worm-like-creatures/streeler/"
+      ]
+    },
+    {
+      "id": "card-7852cccf73699f7652d9c5da",
+      "name": "成晚燒住，枝柴都未短過",
+      "originalTitle": "研究卡｜成晚燒住，枝柴都未短過",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜成晚燒住，枝柴都未短過**\n\n**呢個設定：** Gubraithian Fire 係一種永遠燒唔完嘅魔法火焰，仲可以施喺一枝樹枝上面。唔係每個巫師都識整；不過 Hogwarts 嘅符咒課有提過呢種火。\n\n**你可以咁描述：**「雪落到枝頭，嗞一聲化成白氣。火舌沿住樹皮打咗個圈，你頭先認住嗰粒樹瘤，仲係原封不動。」\n\n**拋畀玩家：** 團用改編：大雪令校內冬市兩邊攤檔嘅火盆都熄咗，老師借出一枝長燃木，交畀你哋安排。可以喺中庭設個暖站，等兩邊嘅人輪流嚟取暖，但自製冰雕嗰組要留人睇住作品；亦可以用提燈載住枝木逐檔行，等大家唔使離開攤位，不過每檔只暖得一陣。火唔會用完，當值嘅同學就會攰。\n\n來源：[Harry Potter Lexicon｜Gubraithian Fire](https://www.hp-lexicon.org/thing/gubraithian-fire/)",
+      "excerpt": "Gubraithian Fire 係一種永遠燒唔完嘅魔法火焰，仲可以施喺一枝樹枝上面。唔係每個巫師都識整；不過 Hogwarts 嘅符咒課有提過呢種火。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/gubraithian-fire/"
+      ]
+    },
+    {
+      "id": "card-76e490281bac3d513664737f",
+      "name": "未飲到啖茶，隻杯就咬你個鼻",
+      "originalTitle": "研究卡｜未飲到啖茶，隻杯就咬你個鼻",
+      "primaryType": "未分類",
+      "tags": [
+        "惡作劇"
+      ],
+      "fullText": "**研究卡｜未飲到啖茶，隻杯就咬你個鼻**\n\n**呢個設定：** 咬鼻茶杯（Nose-Biting Teacup）係 Zonko’s Joke Shop 賣嘅惡作劇道具。乍睇似隻普通茶杯，但你一湊埋去飲，佢就會咬你個鼻。\n\n**你可以咁描述：**「碟上面印住兩朵藍花，睇落斯斯文文。隔籬同學啱啱低頭飲茶，杯沿就『嗒』一聲合埋——佢一抬頭，連隻杯都吊咗起身。」\n\n**拋畀玩家：** 團用改編：一年級茶會開場前，有同學認出頭先咬人嗰隻杯，係由你哋啱啱擺好嘅成套餐具入面拎出嚟嘅。你哋可以即刻收起成批杯，改用飯堂嘅厚身馬克杯，保住茶會，但借出瓷器嘅同學會想知點解；亦可以請拍檔招呼住客人，沿住上茶嘅路線問邊個經手，查清仲有冇杯送咗出去，但要趕喺下一輪斟茶之前。\n\n來源：[Harry Potter Lexicon｜咬鼻茶杯](https://www.hp-lexicon.org/thing/teacup-nose-biting/)",
+      "excerpt": "咬鼻茶杯（Nose-Biting Teacup）係 Zonko’s Joke Shop 賣嘅惡作劇道具。乍睇似隻普通茶杯，但你一湊埋去飲，佢就會咬你個鼻。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/teacup-nose-biting/"
+      ]
+    },
+    {
+      "id": "card-a97196c67c8c33ad0023fb7c",
+      "name": "有金幣，都未必買到一杯嘢飲",
+      "originalTitle": "研究卡｜有金幣，都未必買到一杯嘢飲",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜有金幣，都未必買到一杯嘢飲**\n\n**呢個設定：** 巫師用金加隆（Galleon）、銀西可（Sickle）同銅納特（Knut）。一個加隆換十七個西可，一個西可換二十九個納特。金加隆厚甸甸，幣邊仲刻住編號，認得出係邊個妖精鑄造。\n\n**你可以咁描述：**「金幣喺木枱上打咗個轉，幣邊一圈細字閃過。檔主揭開錢盒，撥咗兩下：『有散銀嗎？我呢度得三個銅仔。』」\n\n**拋畀玩家：** 團用改編：Hogwarts 走廊小市集就收檔，你哋想買最後幾杯熱蘋果汁畀負責執場嘅同學，手上卻得一個加隆。可以去隔籬二手書檔換散銀，但返嚟嗰陣，杯嘢可能已經賣咗；亦可以同檔主傾，用幫手搬返個飲品桶換飲品，留住金幣，但就要比朋友遲一步返休息室。\n\n來源：[Harry Potter Lexicon｜金加隆](https://www.hp-lexicon.org/thing/galleons/)",
+      "excerpt": "巫師用金加隆（Galleon）、銀西可（Sickle）同銅納特（Knut）。一個加隆換十七個西可，一個西可換二十九個納特。金加隆厚甸甸，幣邊仲刻住編號，認得出係邊個妖精鑄造。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/galleons/"
+      ]
+    },
+    {
+      "id": "card-6c55d21cb730d22f4e610e09",
+      "name": "未見到老鼠，先聽到你棚牙",
+      "originalTitle": "研究卡｜未見到老鼠，先聽到你棚牙",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜未見到老鼠，先聽到你棚牙**\n\n**呢個設定：** 蜜糖公爵有款糖叫 Ice Mice。食咗之後，牙齒會格格打顫，仲會吱吱響。唔使真係凍，隔籬位都會以為你凍到牙震。\n\n**你可以咁描述：**「你啱啱抿埋嘴，棚牙就格、格、格咁打起拍子。枱底傳嚟一聲『吱』——唔對路，原來係你自己個口。」\n\n**拋畀玩家：** 團用改編：低年級嘅影子戲就快開場，原本負責扮鼠叫嘅同學把聲沙晒，但佢仲想留喺幕後幫手。你哋可以自願食粒 Ice Mice，叫佢睇住你幾時吱，再推紙老鼠出場；咁就要臨場改節奏，等聲唔等拍。又可以畀佢用濕手指擦杯邊做音效，照原定時機出場，不過嗰隻老鼠聽落可能似一扇好耐冇上油嘅門。\n\n來源：[Harry Potter Lexicon｜Ice Mice](https://www.hp-lexicon.org/thing/ice-mice/)",
+      "excerpt": "蜜糖公爵有款糖叫 Ice Mice。食咗之後，牙齒會格格打顫，仲會吱吱響。唔使真係凍，隔籬位都會以為你凍到牙震。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/ice-mice/"
+      ]
+    },
+    {
+      "id": "card-76f44c983949b6b85150ea6c",
+      "name": "嗰頂高帽，啱啱仲係隻兔",
+      "originalTitle": "研究卡｜嗰頂高帽，啱啱仲係隻兔",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜嗰頂高帽，啱啱仲係隻兔**\n\n**呢個設定：** 斜角巷嘅 Magical Menagerie 係間又逼又嘈嘅魔法寵物店，戴粗黑眼鏡嘅店主除咗賣寵物，仲會教客人點照顧佢哋。店入面有巨型紫色蟾蜍、一籠嘈喧巴閉嘅渡鴉，仲有隻肥白兔，會變成高帽，再變返做兔仔。\n\n**你可以咁描述：**「一入門，渡鴉就嘈到你聽唔清隔籬講乜。你挨近櫃枱想借借位，啱啱仲喺度郁鼻哥嗰隻白兔，轉眼變咗頂高帽。」\n\n**拋畀玩家：** 團用改編：開學前，你哋陪一位新生買寵物。佢一眼就睇中白兔，但一聽到店入面咁嘈，就想快啲買完走。你哋可以請店主喺門邊留個靜啲嘅位，等新生親眼睇多一次兔仔變身，但要等店主招呼埋眼前嗰班客；亦可以先陪佢出去，問清楚佢係想搵隻寵物陪自己，定純粹鍾意嗰頂帽，今日未必買得成，但唔使喺一片嘈音入面做決定。\n\n來源：[Harry Potter Lexicon｜Magical Menagerie](https://www.hp-lexicon.org/place/great-britain-united-kingdom/england/london/diagon-alley/magical-menagerie/)",
+      "excerpt": "斜角巷嘅 Magical Menagerie 係間又逼又嘈嘅魔法寵物店，戴粗黑眼鏡嘅店主除咗賣寵物，仲會教客人點照顧佢哋。店入面有巨型紫色蟾蜍、一籠嘈喧巴閉嘅渡鴉，仲有隻肥白兔，會變成高帽，再變返做兔仔。",
+      "urls": [
+        "https://www.hp-lexicon.org/place/great-britain-united-kingdom/england/london/diagon-alley/magical-menagerie/"
       ]
     }
   ]
