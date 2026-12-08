@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "editorialNote": "主分類依每張研究卡的焦點，每張只設一個；次標籤可多選。危險、違禁物品同禁忌／黑魔法並不等同。所有「你可以咁描述」「拋畀玩家」「團用改編」均為原研究卡的創作／DM 建議，唔係官方情節或 D&D 官方規則；此頁冇新增規則。蟾蜍依生物主題歸入魔法生物，唔代表每隻蟾蜍都有魔法；Horklump 依原文歸生物而唔係植物。",
   "categories": [
     "物件",
@@ -20,7 +20,7 @@
     "魔法與課程": 4,
     "人物與靈體": 3,
     "植物": 2,
-    "未分類": 151
+    "未分類": 155
   },
   "entries": [
     {
@@ -3200,6 +3200,54 @@
       "excerpt": "喺亞洲同中東，飛氈係常見嘅巫師交通工具；英國以前都有人用，仲有坐得落十二個人嘅款式。後來英國將地氈列為唔准施魔法嘅麻瓜物品，飛氈亦唔可以合法入口。",
       "urls": [
         "https://www.hp-lexicon.org/thing/flying-carpet/"
+      ]
+    },
+    {
+      "id": "card-58a33e87c6ed66c807b73c53",
+      "name": "合唱團嘅低音部，係幾隻大蟾蜍",
+      "originalTitle": "研究卡｜合唱團嘅低音部，係幾隻大蟾蜍",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜合唱團嘅低音部，係幾隻大蟾蜍**\n\n**呢個設定：** 電影版嘅 Hogwarts 迎新宴有隊合唱團，學生一邊唱，一邊捧住大大隻蟾蜍。人聲唱旋律，蟾蜍就用一聲聲低沉嘅「咕呱」和唱。\n\n**你可以咁描述：**「指揮棒一抬，成排學生吸定一口氣。最細嗰個團員懷裏嘅蟾蜍鼓起個喉嚨，仲未輪到佢，就咕呱一聲，震到隔籬張樂譜都郁咗一下。」\n\n**拋畀玩家：** 團用改編：你哋負責今晚嘅開場曲，偏偏有隻蟾蜍一聽到拍手就搶拍，而台下已經有人跟住打拍子。你哋可以請觀眾改拍大髀，保住排練好嘅版本，但要有人上台帶住全場試一次；亦可以將掌聲編入首歌，俾觀眾做埋伴奏，不過團員要即場改入拍，仲要約定邊個示意全場停。\n\n來源：[Harry Potter Lexicon｜Hogwarts 合唱團](https://www.hp-lexicon.org/thing/hogwarts-choir/)",
+      "excerpt": "電影版嘅 Hogwarts 迎新宴有隊合唱團，學生一邊唱，一邊捧住大大隻蟾蜍。人聲唱旋律，蟾蜍就用一聲聲低沉嘅「咕呱」和唱。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/hogwarts-choir/"
+      ]
+    },
+    {
+      "id": "card-0845334de7095684f5f38707",
+      "name": "掃帚最舒服嗰截，睇落乜都冇",
+      "originalTitle": "研究卡｜掃帚最舒服嗰截，睇落乜都冇",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜掃帚最舒服嗰截，睇落乜都冇**\n\n**呢個設定：** 1820 年發明嘅 Cushioning Charm（軟墊咒），會喺飛天掃帚嘅坐位變出一個睇唔見嘅軟墊。望落仲係一條硬掘掘嘅木柄，坐上去先知差幾遠。\n\n**你可以咁描述：**「你用指節敲一敲木柄，篤篤兩聲。到你跨上去，身體卻輕輕沉低少少，好似坐落一張畀人收埋咗嘅梳化。」\n\n**拋畀玩家：** 團用改編：一年級第一次離地練習，器材房先至發現，三支有軟墊嘅掃帚撈咗入一堆舊掃帚。離上堂得幾分鐘，有同學話上次坐到痛，今次唔想再試。你哋可以請老師畀大家喺地面逐支試坐，搵齊先起飛，不過少咗時間練轉彎；又或者同老師商量分組輪用，未輪到嘅人喺地面指路，人人都有份，但每人飛少一圈。\n\n來源：[Harry Potter Lexicon｜軟墊咒嘅發明](https://www.hp-lexicon.org/event/1820-elliot-smethwyk-invents-the-cushioning-charm/)",
+      "excerpt": "1820 年發明嘅 Cushioning Charm（軟墊咒），會喺飛天掃帚嘅坐位變出一個睇唔見嘅軟墊。望落仲係一條硬掘掘嘅木柄，坐上去先知差幾遠。",
+      "urls": [
+        "https://www.hp-lexicon.org/event/1820-elliot-smethwyk-invents-the-cushioning-charm/"
+      ]
+    },
+    {
+      "id": "card-dee9ef929795eea2e1deec46",
+      "name": "獎盾上面有四個名，舊相入面有五個人",
+      "originalTitle": "研究卡｜獎盾上面有四個名，舊相入面有五個人",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜獎盾上面有四個名，舊相入面有五個人**\n\n**呢個設定：** Hogwarts 三樓有間獎盃室，舊獎盃、銀碟、盾牌同獎章都收喺水晶陳列櫃入面，仲有歷屆男女學生會主席嘅名單。想知學校以前表揚過啲乜，唔使翻校史，沿住啲櫃行一圈就有得睇。\n\n**你可以咁描述：**「窗外嘅月光照過水晶櫃，成排銀盃逐隻亮起。最底嗰塊盾牌磨到照得見你塊面，但刻住人名嗰幾行，仲有擦唔走嘅黑痕。」\n\n**拋畀玩家：** 團用改編：一年級學生幫手寫校史展覽嘅展牌，發現一塊接力賽獎盾刻咗四個名，但同年嘅隊相有五個人。你哋可以去搵舊比賽紀錄，查第五個人有冇落場，但未必趕得切開幕；亦可以請返校校友認相，順便聽佢講當年點練，但佢記得嘅版本未必同隊友一樣。展牌寫乜，留畀你哋決定。\n\n來源：[Harry Potter Lexicon｜Hogwarts 獎盃室](https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-third-floor/trophy-room/)",
+      "excerpt": "Hogwarts 三樓有間獎盃室，舊獎盃、銀碟、盾牌同獎章都收喺水晶陳列櫃入面，仲有歷屆男女學生會主席嘅名單。想知學校以前表揚過啲乜，唔使翻校史，沿住啲櫃行一圈就有得睇。",
+      "urls": [
+        "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-third-floor/trophy-room/"
+      ]
+    },
+    {
+      "id": "card-51067b2090b8fa306e0af028",
+      "name": "熄燈之後，床底有團毛喺度哼歌",
+      "originalTitle": "研究卡｜熄燈之後，床底有團毛喺度哼歌",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜熄燈之後，床底有團毛喺度哼歌**\n\n**呢個設定：** Puffskein 係巫師小朋友鍾意養嘅寵物，成個圓碌碌，似一團布甸黃色嘅軟毛，開心嗰陣會低低咁哼。佢條舌頭又長又幼，剩飯、蜘蛛，甚至鼻屎都啱佢胃口。\n\n**你可以咁描述：**「床底傳嚟一陣低低嘅嗡聲。一條粉紅色嘅幼舌由床裙底伸出嚟，沿住地板一掃，啱啱跌落地嗰粒多士碎就冇咗。」\n\n**拋畀玩家：** 團用改編：熄燈後，有個新生攬住枕頭企喺門口，話連續兩晚瞓到一半，有條舌頭撩佢個鼻；養嗰隻 Puffskein 嘅室友就怕一報告，老師會叫佢送走寵物。你哋可以攞晚餐剩低嘅麵包碎，試吓引佢去遠啲嘅籃，今晚有望瞓得安樂，但聽晚仲要有人記得餵；亦可以同兩個室友傾輪流照顧或者換睡位，唔使靠食物引開佢，不過要先搵到大家都肯試嘅安排。\n\n來源：[Harry Potter Lexicon｜Puffskein](https://www.hp-lexicon.org/creature/small-magical-creatures/puffskein/)",
+      "excerpt": "Puffskein 係巫師小朋友鍾意養嘅寵物，成個圓碌碌，似一團布甸黃色嘅軟毛，開心嗰陣會低低咁哼。佢條舌頭又長又幼，剩飯、蜘蛛，甚至鼻屎都啱佢胃口。",
+      "urls": [
+        "https://www.hp-lexicon.org/creature/small-magical-creatures/puffskein/"
       ]
     }
   ]
