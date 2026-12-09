@@ -13,14 +13,14 @@
     "未分類"
   ],
   "categoryCounts": {
-    "物件": 39,
+    "物件": 40,
     "校園規則": 5,
     "魔法生物": 23,
     "地點與課室": 3,
     "魔法與課程": 4,
     "人物與靈體": 3,
     "植物": 2,
-    "未分類": 155
+    "未分類": 157
   },
   "entries": [
     {
@@ -3248,6 +3248,44 @@
       "excerpt": "Puffskein 係巫師小朋友鍾意養嘅寵物，成個圓碌碌，似一團布甸黃色嘅軟毛，開心嗰陣會低低咁哼。佢條舌頭又長又幼，剩飯、蜘蛛，甚至鼻屎都啱佢胃口。",
       "urls": [
         "https://www.hp-lexicon.org/creature/small-magical-creatures/puffskein/"
+      ]
+    },
+    {
+      "id": "card-f01d8ebebc51f1992f1769c1",
+      "name": "歌手未到，休息室已經有人跟住唱",
+      "originalTitle": "研究卡｜歌手未到，休息室已經有人跟住唱",
+      "primaryType": "未分類",
+      "tags": [
+        "私隱"
+      ],
+      "fullText": "**研究卡｜歌手未到，休息室已經有人跟住唱**\n\n**呢個設定：** 巫師都有自己嘅電台：Wizarding Wireless Network（WWN）既報新聞，亦播音樂。歌手 Celestina Warbeck 有個受歡迎嘅節目叫《Witching Hour》，唔使買飛，扭開收音機就有得聽。\n\n**你可以咁描述：**「收音機沙沙兩聲，傳出一下銅管聲。窗台邊嗰個平時點名都細細聲嘅同學，竟然一個字都冇唱錯。」\n\n**拋畀玩家：** 團用改編：電台向 Hogwarts 徵集一分鐘錄音，主題係「新生第一晚」。級長想交排練好嘅歡迎詞；一個新生就想講自己第一晚掛住屋企，但唔想俾同學認出把聲。你哋可以幫佢匿名代讀，保住佢嘅私隱，但要由你哋答級長點解改稿；亦可以邀請幾個新生各講一句，唔使一個人代表全級，不過截稿前未必等得齊人。\n\n來源：[Harry Potter Lexicon｜巫師無線電台](https://www.hp-lexicon.org/thing/wizarding-wireless-network-wwn/)",
+      "excerpt": "巫師都有自己嘅電台：Wizarding Wireless Network（WWN）既報新聞，亦播音樂。歌手 Celestina Warbeck 有個受歡迎嘅節目叫《Witching Hour》，唔使買飛，扭開收音機就有得聽。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/wizarding-wireless-network-wwn/"
+      ]
+    },
+    {
+      "id": "card-eea1c04007c0f7826dcc4fd9",
+      "name": "掃帚調轉坐，籬笆當球網",
+      "originalTitle": "研究卡｜掃帚調轉坐，籬笆當球網",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜掃帚調轉坐，籬笆當球網**\n\n**呢個設定：** Swivenhodge 係一種源自英格蘭赫里福德郡嘅掃帚遊戲。玩家要倒轉坐，用掃帚尾嘅刷毛將吹脹嘅豬膀胱拍過樹籬。對面接唔到，就得一分。\n\n**你可以咁描述：**「掃帚尾擦過籬笆，扯甩幾塊葉。個球『卜』一聲彈過去，對面嗰個同學擰轉頭先發現，自己一路望住相反方向。」\n\n**拋畀玩家：** 團用改編：飛行堂完咗，有同學約你哋打一局。有個新生平時冇機會練掃帚，想落場又唔想全班特登讓佢。你哋可以提議頭三球唔計分，等大家摸熟先開波，但贏咗第一球嗰邊可能唔肯；亦可以改打雙人賽，一個望波、一個揮掃帚，每球交換，咁就考你哋叫位多過考飛得快。放飯鐘一響，打到幾多就幾多。\n\n來源：[Harry Potter Lexicon｜Swivenhodge](https://www.hp-lexicon.org/thing/swivenhodge/)",
+      "excerpt": "Swivenhodge 係一種源自英格蘭赫里福德郡嘅掃帚遊戲。玩家要倒轉坐，用掃帚尾嘅刷毛將吹脹嘅豬膀胱拍過樹籬。對面接唔到，就得一分。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/swivenhodge/"
+      ]
+    },
+    {
+      "id": "card-db6e48a286ba648399b3d6a1",
+      "name": "羽毛筆想寫低個名，本書「啪」一聲閂埋",
+      "originalTitle": "研究卡｜羽毛筆想寫低個名，本書「啪」一聲閂埋",
+      "primaryType": "物件",
+      "tags": [],
+      "fullText": "**研究卡｜羽毛筆想寫低個名，本書「啪」一聲閂埋**\n\n**呢個設定：** Hogwarts 有座上鎖嘅小塔，入面放住一支接納之筆同一本入學之書。細路第一次顯露魔法，支筆就會浮出墨水樽，想寫低佢個名；但本書嫌證據未夠，就會即刻合埋。個名未寫入去，學校就唔會收生。\n\n**你可以咁描述：**「銀色墨水喺筆尖聚成一滴，差少少就掂到泛黃嘅紙。啪！書皮猛然合上，支筆仲懸喺半空。」\n\n**拋畀玩家：** 團用改編：假期前，有同學拜託你哋幫手。佢細妹仲未收到信，但話自己試過冇掂過窗簾，就令佢拉埋。你哋可以陪佢問老師點解一點魔法跡象未必夠，換到一個解釋，但換唔到一封信；亦可以趁假期同細妹重返嗰扇窗，睇吓當時仲有冇風、附近有冇人施法。就算搵到線索，講唔講畀屋企人聽，都可以先由細妹決定。\n\n來源：[Harry Potter｜接納之筆與入學之書](https://www.harrypotter.com/writing-by-jk-rowling/the-quill-of-acceptance-and-the-book-of-admittance)",
+      "excerpt": "Hogwarts 有座上鎖嘅小塔，入面放住一支接納之筆同一本入學之書。細路第一次顯露魔法，支筆就會浮出墨水樽，想寫低佢個名；但本書嫌證據未夠，就會即刻合埋。個名未寫入去，學校就唔會收生。",
+      "urls": [
+        "https://www.harrypotter.com/writing-by-jk-rowling/the-quill-of-acceptance-and-the-book-of-admittance"
       ]
     }
   ]
