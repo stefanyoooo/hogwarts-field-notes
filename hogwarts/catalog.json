@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "editorialNote": "主分類依每張研究卡的焦點，每張只設一個；次標籤可多選。危險、違禁物品同禁忌／黑魔法並不等同。所有「你可以咁描述」「拋畀玩家」「團用改編」均為原研究卡的創作／DM 建議，唔係官方情節或 D&D 官方規則；此頁冇新增規則。蟾蜍依生物主題歸入魔法生物，唔代表每隻蟾蜍都有魔法；Horklump 依原文歸生物而唔係植物。",
   "categories": [
     "物件",
@@ -20,7 +20,7 @@
     "魔法與課程": 4,
     "人物與靈體": 3,
     "植物": 2,
-    "未分類": 164
+    "未分類": 168
   },
   "entries": [
     {
@@ -3374,6 +3374,54 @@
       "excerpt": "Hogwarts 有個由十二名巫師組成嘅校董會，監督學校運作。佢哋唔只可以暫停校長職務；如果認為學校唔安全，仲可以決定停辦。即係話，就算校長想照常開課，都唔一定由佢話事。",
       "urls": [
         "https://www.hp-lexicon.org/thing/hogwarts-board-of-governors/"
+      ]
+    },
+    {
+      "id": "card-e65247157aaa32ff5af11304",
+      "name": "把聲冇咗，帶路嗰個仲係你",
+      "originalTitle": "研究卡｜把聲冇咗，帶路嗰個仲係你",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜把聲冇咗，帶路嗰個仲係你**\n\n**呢個設定：** 噤聲咒（Silencio）唔係令成間房靜晒，而係令中咒嘅對象出唔到聲。Hogwarts 五年級魔咒堂會用牛蛙同烏鴉嚟練習；一年級生未識施咒，一樣可以親身經歷冇咗把聲有幾唔方便。\n\n**你可以咁描述：**「學姐張開嘴，冇聲。佢用鞋尖敲咗兩下石地，嗒、嗒，等你哋望過嚟，先指住手上嗰張校園地圖。」\n\n**拋畀玩家：** 團用改編：學姐自願做噤聲咒示範，點知到咗帶新生遊校嘅時間，把聲仲未返。佢想照帶，尤其想俾大家睇一條地圖冇畫嘅捷徑。你哋可以同佢約好手勢，由佢領路、你哋幫口，但行到岔口要停低確認，唔好代佢估；亦可以先用地圖帶大家行正路，等佢休息，代價係今次要放棄佢最想介紹嗰一站。\n\n來源：[Harry Potter Lexicon｜噤聲咒](https://www.hp-lexicon.org/magic/silencing-charm/)",
+      "excerpt": "噤聲咒（Silencio）唔係令成間房靜晒，而係令中咒嘅對象出唔到聲。Hogwarts 五年級魔咒堂會用牛蛙同烏鴉嚟練習；一年級生未識施咒，一樣可以親身經歷冇咗把聲有幾唔方便。",
+      "urls": [
+        "https://www.hp-lexicon.org/magic/silencing-charm/"
+      ]
+    },
+    {
+      "id": "card-bc519dda59fb35a495a67be0",
+      "name": "馬房冇人當值，但有人守夜",
+      "originalTitle": "研究卡｜馬房冇人當值，但有人守夜",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜馬房冇人當值，但有人守夜**\n\n**呢個設定：** Porlock 係一種得兩呎高、成身亂毛嘅魔法生物，靠一對分趾蹄行路。佢專門守護馬匹，平時混喺馬群入面，或者蜷喺馬房嘅乾草堆度；偏偏一有人行近，佢就匿埋。Hogwarts 高年級嘅奇獸飼育學會教到佢。\n\n**你可以咁描述：**「馬槽底傳嚟兩下輕輕嘅蹄聲。你盞燈一照過去，乾草堆郁咗一下；隔籬匹小馬低低噴咗口氣，反而定咗落嚟。」\n\n**拋畀玩家：** 團用改編：暴雨前，馬房要清空，但最後嗰匹小馬唔肯離開乾草堆。你哋可以熄燈退到門外，打開通往新棚嘅閘，俾 Porlock 自己陪小馬行過去，但要等，雨已經打入門口；亦可以托熟悉小馬嘅馬伕即刻牽佢走，再留條冇人守住嘅路俾 Porlock 跟上。小馬快啲到安全地方，但兩個拍檔要分開一陣。\n\n來源：[Harry Potter Lexicon｜Porlock](https://www.hp-lexicon.org/creature/gnomes-and-other-small-human-like-creatures/porlock/)",
+      "excerpt": "Porlock 係一種得兩呎高、成身亂毛嘅魔法生物，靠一對分趾蹄行路。佢專門守護馬匹，平時混喺馬群入面，或者蜷喺馬房嘅乾草堆度；偏偏一有人行近，佢就匿埋。Hogwarts 高年級嘅奇獸飼育學會教到佢。",
+      "urls": [
+        "https://www.hp-lexicon.org/creature/gnomes-and-other-small-human-like-creatures/porlock/"
+      ]
+    },
+    {
+      "id": "card-a6aa3d9f9a31f1a3df911c54",
+      "name": "塊佈景拆唔落，不如成塊搬",
+      "originalTitle": "研究卡｜塊佈景拆唔落，不如成塊搬",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜塊佈景拆唔落，不如成塊搬**\n\n**呢個設定：** 永久黏貼咒（Permanent Sticking Charm）可以將兩樣嘢牢牢黏埋，黏好之後極難分開。用嚟掛海報、旗幟同掛毯好方便；但如果塊板係借返嚟嘅，收場就冇咁簡單。\n\n**你可以咁描述：**「你捏住紙月亮一角輕輕一揭。月亮紋風不動，反而成幅木屏風向你行前咗半步。」\n\n**拋畀玩家：** 團用改編：一年級嘅戲啱啱做完，滿佈紙月亮嘅屏風要喺晚飯前還畀木偶社，但佢哋原本要用嗰面做白底。你哋可以幫手將屏風掉轉，用背面照常開場，但要重新排練木偶出入嘅位置；亦可以同木偶社傾，保留月夜做新佈景，換你哋幫手改燈光同試演。紙月亮唔一定要拆，兩班人嘅時間就要自己傾掂。\n\n來源：[Harry Potter Lexicon｜永久黏貼咒](https://www.hp-lexicon.org/magic/permanent-sticking-charm/)",
+      "excerpt": "永久黏貼咒（Permanent Sticking Charm）可以將兩樣嘢牢牢黏埋，黏好之後極難分開。用嚟掛海報、旗幟同掛毯好方便；但如果塊板係借返嚟嘅，收場就冇咁簡單。",
+      "urls": [
+        "https://www.hp-lexicon.org/magic/permanent-sticking-charm/"
+      ]
+    },
+    {
+      "id": "card-cc7ec00ce88672e7ae291300",
+      "name": "襪未洗，成間宿舍已經知",
+      "originalTitle": "研究卡｜襪未洗，成間宿舍已經知",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜襪未洗，成間宿舍已經知**\n\n**呢個設定：** 活米村嘅 Gladrags Wizardwear 有賣古怪襪：有啲閃住金銀星星，有啲一臭得滯就會大叫。最妙係，你未必聞到陣味，但隔籬床已經聽到。\n\n**你可以咁描述：**「熄燈冇耐，洗衣籃忽然『呀——』一聲。你揭起最面嗰件校袍，聲音即刻大到走廊都聽得見。」\n\n**拋畀玩家：** 團用改編：兩間宿舍嘅待洗衫撈埋咗，偏偏巡房級長就快到。有同學想即刻將尖叫襪浸水，另一個就話佢件校袍入面仲有張唔可以濕嘅手寫地圖。你哋可以先叫醒兩房同學認衫，快啲分好，但要打擾成班人；亦可以請級長幫手搬個籃去洗衣房慢慢執，唔使嘈醒全層，但就要交代點解兩房嘅衫會撈埋一齊。\n\n來源：[Harry Potter Lexicon｜《火盃的考驗》第 27 章](https://www.hp-lexicon.org/source/the-harry-potter-novels/gf/gf27/)",
+      "excerpt": "活米村嘅 Gladrags Wizardwear 有賣古怪襪：有啲閃住金銀星星，有啲一臭得滯就會大叫。最妙係，你未必聞到陣味，但隔籬床已經聽到。",
+      "urls": [
+        "https://www.hp-lexicon.org/source/the-harry-potter-novels/gf/gf27/"
       ]
     }
   ]
