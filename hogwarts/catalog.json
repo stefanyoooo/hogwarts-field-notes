@@ -20,7 +20,7 @@
     "魔法與課程": 4,
     "人物與靈體": 3,
     "植物": 2,
-    "未分類": 168
+    "未分類": 172
   },
   "entries": [
     {
@@ -3422,6 +3422,54 @@
       "excerpt": "活米村嘅 Gladrags Wizardwear 有賣古怪襪：有啲閃住金銀星星，有啲一臭得滯就會大叫。最妙係，你未必聞到陣味，但隔籬床已經聽到。",
       "urls": [
         "https://www.hp-lexicon.org/source/the-harry-potter-novels/gf/gf27/"
+      ]
+    },
+    {
+      "id": "card-de81d6ced6df02af81d3ee36",
+      "name": "隻雀一世唔出聲，最後一聲由尾播起",
+      "originalTitle": "研究卡｜隻雀一世唔出聲，最後一聲由尾播起",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜隻雀一世唔出聲，最後一聲由尾播起**\n\n**呢個設定：** Jobberknoll 係一種有藍色斑點、食細昆蟲嘅小雀。佢一世都唔出聲，直到臨死先發出一聲長叫，將一生聽過嘅所有聲音倒轉播返出嚟。\n\n**你可以咁描述：**「藍斑小雀伏喺軟墊上，忽然拉出一聲又尖又長嘅叫聲。入面有幾下倒轉咗嘅鐘聲，跟住係一段你認得、但聽唔明嘅口哨。」\n\n**拋畀玩家：** 團用改編：鐘樓養住嘅一隻老雀啱啱壽終，老師錄低咗佢最後一聲。走廊幅慶典旗同一朝唔見咗；錄音入面有推車轆聲，亦夾住一段同學嘅私下對話。你哋可以請老師只剪出轆聲畀搬運工辨認，唔使公開人哋講過乜，但可能錯過有用嘅人聲；亦可以唔用錄音，趁佈置未開始，沿走廊查新轆印、問值日生，代價係要同時間鬥快。\n\n來源：[Harry Potter Wiki｜Jobberknoll](https://harrypotter.fandom.com/wiki/Jobberknoll)",
+      "excerpt": "Jobberknoll 係一種有藍色斑點、食細昆蟲嘅小雀。佢一世都唔出聲，直到臨死先發出一聲長叫，將一生聽過嘅所有聲音倒轉播返出嚟。",
+      "urls": [
+        "https://harrypotter.fandom.com/wiki/Jobberknoll"
+      ]
+    },
+    {
+      "id": "card-bae3b9d71ba229a8c249c990",
+      "name": "寵物店入面，頂禮帽識跳",
+      "originalTitle": "研究卡｜寵物店入面，頂禮帽識跳",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜寵物店入面，頂禮帽識跳**\n\n**呢個設定：** 斜角巷嘅魔法寵物店 Magical Menagerie 又逼又嘈，籠入面有大隻紫蟾蜍、嘈喧巴閉嘅渡鴉，仲有隻會變成高帽、再變返兔仔嘅肥白兔。戴住厚黑框眼鏡嘅店主除咗賣寵物同老鼠補藥，仲會教客人點照顧動物。\n\n**你可以咁描述：**「渡鴉喺你頭頂呱呱叫。櫃面隻白兔縮一縮鼻，眨眼就變咗頂高帽，帽邊仲喺度微微震。」\n\n**拋畀玩家：** 團用改編：開學前，兩個同學都想領養白兔。一個想帶佢做魔術表演，另一個打算放佢喺安靜嘅房，店主就請你哋幫手睇吓佢鍾意邊種環境。可以各試一陣，等兔仔自己行近，但店入面嘅雀聲可能影響觀察；亦可以說服店主留佢多一晚，等打烊後再試，不過兩位同學就唔能夠今日帶佢返屋企。\n\n來源：[Harry Potter Lexicon｜Magical Menagerie](https://www.hp-lexicon.org/place/great-britain-united-kingdom/england/london/diagon-alley/magical-menagerie/)",
+      "excerpt": "斜角巷嘅魔法寵物店 Magical Menagerie 又逼又嘈，籠入面有大隻紫蟾蜍、嘈喧巴閉嘅渡鴉，仲有隻會變成高帽、再變返兔仔嘅肥白兔。戴住厚黑框眼鏡嘅店主除咗賣寵物同老鼠補藥，仲會教客人點照顧動物。",
+      "urls": [
+        "https://www.hp-lexicon.org/place/great-britain-united-kingdom/england/london/diagon-alley/magical-menagerie/"
+      ]
+    },
+    {
+      "id": "card-83f27c2f03c85aea41bddab0",
+      "name": "花槽啲菇，識伸觸鬚捉蚯蚓",
+      "originalTitle": "研究卡｜花槽啲菇，識伸觸鬚捉蚯蚓",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜花槽啲菇，識伸觸鬚捉蚯蚓**\n\n**呢個設定：** Horklump 生得似一朵披住硬毛嘅粉紅蘑菇，但佢唔係植物，係食肉動物。佢會伸出觸鬚捉蚯蚓，繁殖快到好快就佔滿成個花園。偏偏花園地精最鍾意食佢。\n\n**你可以咁描述：**「泥面拱起一條幼幼嘅脊，一條蚯蚓探個頭出嚟。隔籬嗰朵粉紅菇郁都冇郁，底下就伸咗條觸鬚出嚟，一捲，蚯蚓冇咗。」\n\n**拋畀玩家：** 團用改編：聽朝低年級要喺露天花圃種豆，今晚粉紅菇已經由一個角落生到成排都係。你哋可以開一道矮閘，畀地精入嚟食餐飽，但要諗點阻住佢哋順手掘亂隔籬嘅花床；亦可以用濕泥同蚯蚓做餌，試吓逐撮引入桶搬走，保住花床，但可能要忙到熄燈。\n\n來源：[Harry Potter Lexicon｜Horklumps](https://www.hp-lexicon.org/creature/magical-pests/horklump/)",
+      "excerpt": "Horklump 生得似一朵披住硬毛嘅粉紅蘑菇，但佢唔係植物，係食肉動物。佢會伸出觸鬚捉蚯蚓，繁殖快到好快就佔滿成個花園。偏偏花園地精最鍾意食佢。",
+      "urls": [
+        "https://www.hp-lexicon.org/creature/magical-pests/horklump/"
+      ]
+    },
+    {
+      "id": "card-e8ae3dbaaeec1a94adeaf75e",
+      "name": "去得活米村，仲差一個簽名",
+      "originalTitle": "研究卡｜去得活米村，仲差一個簽名",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜去得活米村，仲差一個簽名**\n\n**呢個設定：** Hogwarts 由三年級開始，先畀學生喺指定週末去活米村（Hogsmeade）。夠年級都唔代表可以跟隊：張同意書要有家長或者監護人簽名。\n\n**你可以咁描述：**「門廊傳嚟一陣銀幣碰撞聲，有人一路排隊，一路夾錢買糖。你前面嗰位同學將張同意書摺完又打開，簽名嗰格仲係白嘅。」\n\n**拋畀玩家：** 團用改編：你哋約好今朝同一位三年級同學喺校內試玩佢設計嘅桌遊，但佢最想搵嗰位試玩者只肯喺村入面等，而佢張同意書仲未簽。你哋可以趕喺點名前幫佢聯絡監護人，睇吓趕唔趕得切簽返，代價係少咗時間試玩；亦可以請有資格出村嘅同學帶副遊戲去，攞到意見，但設計者冇得親眼睇對方喺邊條規則卡住。\n\n來源：[Harry Potter Lexicon｜《阿茲卡班的逃犯》第 1 章](https://www.hp-lexicon.org/source/the-harry-potter-novels/pa/pa1/)",
+      "excerpt": "Hogwarts 由三年級開始，先畀學生喺指定週末去活米村（Hogsmeade）。夠年級都唔代表可以跟隊：張同意書要有家長或者監護人簽名。",
+      "urls": [
+        "https://www.hp-lexicon.org/source/the-harry-potter-novels/pa/pa1/"
       ]
     }
   ]
