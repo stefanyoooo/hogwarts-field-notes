@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-14",
   "editorialNote": "主分類依每張研究卡的焦點，每張只設一個；次標籤可多選。危險、違禁物品同禁忌／黑魔法並不等同。所有「你可以咁描述」「拋畀玩家」「團用改編」均為原研究卡的創作／DM 建議，唔係官方情節或 D&D 官方規則；此頁冇新增規則。蟾蜍依生物主題歸入魔法生物，唔代表每隻蟾蜍都有魔法；Horklump 依原文歸生物而唔係植物。",
   "categories": [
     "物件",
@@ -20,7 +20,7 @@
     "魔法與課程": 4,
     "人物與靈體": 3,
     "植物": 2,
-    "未分類": 172
+    "未分類": 178
   },
   "entries": [
     {
@@ -3470,6 +3470,82 @@
       "excerpt": "Hogwarts 由三年級開始，先畀學生喺指定週末去活米村（Hogsmeade）。夠年級都唔代表可以跟隊：張同意書要有家長或者監護人簽名。",
       "urls": [
         "https://www.hp-lexicon.org/source/the-harry-potter-novels/pa/pa1/"
+      ]
+    },
+    {
+      "id": "card-5f8a84146a0038840c87a420",
+      "name": "個殼鑲晒寶石，噴火嗰邊先要睇實",
+      "originalTitle": "研究卡｜個殼鑲晒寶石，噴火嗰邊先要睇實",
+      "primaryType": "未分類",
+      "tags": [
+        "考試"
+      ],
+      "fullText": "**研究卡｜個殼鑲晒寶石，噴火嗰邊先要睇實**\n\n**呢個設定：** 火蟹（Fire Crab）個名有個「蟹」字，外形卻似隻背住寶石殼嘅大龜。佢會由尾嗰邊噴火；Hogwarts 五年級嘅奇獸飼育考試，就要示範點樣餵佢同清理佢住嘅地方，又唔會嚴重燒傷自己。\n\n**你可以咁描述：**「碎石路傳嚟一陣沙沙聲。你以為有人跌咗粒寶石，行近先見到成排寶石喺度郁。隻火蟹慢慢擰身，尾後嘅空氣開始熱到扭曲。」\n\n**拋畀玩家：** 團用改編：低年級學生幫手派飼料時，火蟹爬咗出圍欄，尾啱啱對住排隊入場嘅同學。你哋可以先疏散人群，等老師接手，但火蟹可能趁空檔爬入器材房；亦可以喺空地放低飼料，引佢將尾轉離人群，但要先睇清楚佢轉身時會掃過邊邊。\n\n來源：[Harry Potter Lexicon｜Fire Crab](https://www.hp-lexicon.org/creature/reptiles-and-amphibians/fire-crab/)",
+      "excerpt": "火蟹（Fire Crab）個名有個「蟹」字，外形卻似隻背住寶石殼嘅大龜。佢會由尾嗰邊噴火；Hogwarts 五年級嘅奇獸飼育考試，就要示範點樣餵佢同清理佢住嘅地方，又唔會嚴重燒傷自己。",
+      "urls": [
+        "https://www.hp-lexicon.org/creature/reptiles-and-amphibians/fire-crab/"
+      ]
+    },
+    {
+      "id": "card-d175a184dff6fdae6cff0ebc",
+      "name": "岸上聽似尖叫，水底原來有商有量",
+      "originalTitle": "研究卡｜岸上聽似尖叫，水底原來有商有量",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜岸上聽似尖叫，水底原來有商有量**\n\n**呢個設定：** Hogwarts 湖中央嘅水底，有條人魚村。石屋長滿水藻，有啲屋仲有水草花園。人魚喺水面講自己嘅語言 Mermish，聽落似尖叫；到咗水底，佢哋就可以用人類嘅語言同你傾偈。\n\n**你可以咁描述：**「棧橋底傳嚟一聲尖叫。你低頭，一隻灰色嘅手由水面伸出嚟，冇捉你，只係用指節敲咗敲你手上嗰捆燈繩。」\n\n**拋畀玩家：** 團用改編：低年級生準備放浮燈，人魚游過嚟攔住第一盞，但冇人聽得明佢講乜。你哋可以攤開佈置圖，請佢指出邊段水路要留空，即場改燈陣；亦可以暫停放燈，搵識 Mermish 嘅老師嚟翻譯，問清楚對方點解介意，但岸邊等睇亮燈嘅同學就要等耐啲。\n\n來源：[Harry Potter Lexicon｜Merpeople](https://www.hp-lexicon.org/creature/sentient/merpeople/)",
+      "excerpt": "Hogwarts 湖中央嘅水底，有條人魚村。石屋長滿水藻，有啲屋仲有水草花園。人魚喺水面講自己嘅語言 Mermish，聽落似尖叫；到咗水底，佢哋就可以用人類嘅語言同你傾偈。",
+      "urls": [
+        "https://www.hp-lexicon.org/creature/sentient/merpeople/"
+      ]
+    },
+    {
+      "id": "card-76c45b5e28d428145ffc52b7",
+      "name": "同一件長袍，出門保暖，入屋唔焗",
+      "originalTitle": "研究卡｜同一件長袍，出門保暖，入屋唔焗",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜同一件長袍，出門保暖，入屋唔焗**\n\n**呢個設定：** 斜角巷嘅摩金夫人長袍店（Madam Malkin’s）除咗賣 Hogwarts 校袍，仲有識自己熨平、可以加長，甚至識調節溫度嘅長袍。買衫嗰陣，除咗試啱唔啱身，仲可以諗吓著住佢要做啲乜。\n\n**你可以咁描述：**「店員推開後門，一陣冷風捲入嚟。你試著嗰件長袍本來涼浸浸，行到門口，兩邊袖口就慢慢暖起嚟。」\n\n**拋畀玩家：** 團用改編：迎新日，你哋要輪流出城堡門口接人，但班費只夠租一件調溫袍，而啱身嗰件偏偏冇袋。你哋可以請店員加個袋裝名單，但要留低等改衫；亦可以照租，安排一個人留喺門內對名單，其他人輪流接人，但每次交更都要講清楚邊個仲未到。\n\n來源：[Harry Potter Lexicon｜摩金夫人長袍店](https://www.hp-lexicon.org/place/great-britain-united-kingdom/england/london/diagon-alley/madam-malkins-robes-for-all-occasions/)",
+      "excerpt": "斜角巷嘅摩金夫人長袍店（Madam Malkin’s）除咗賣 Hogwarts 校袍，仲有識自己熨平、可以加長，甚至識調節溫度嘅長袍。買衫嗰陣，除咗試啱唔啱身，仲可以諗吓著住佢要做啲乜。",
+      "urls": [
+        "https://www.hp-lexicon.org/place/great-britain-united-kingdom/england/london/diagon-alley/madam-malkins-robes-for-all-occasions/"
+      ]
+    },
+    {
+      "id": "card-02a63c20a17745259f013627",
+      "name": "盞燈冇熄，只係畀人收咗入袋",
+      "originalTitle": "研究卡｜盞燈冇熄，只係畀人收咗入袋",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜盞燈冇熄，只係畀人收咗入袋**\n\n**呢個設定：** 熄燈器（Deluminator）細細件，似個打火機。撳一下，佢可以將燈光收埋；再撳，光球就會飛返去，重新點亮原來嗰啲燈。最好玩嘅地方係：光唔係冇咗，只係暫時唔喺盞燈度。\n\n**你可以咁描述：**「啪一聲，牆燈暗落嚟，一粒暖黃色嘅光飛入你掌心嗰個小盒。再一聲啪，光沿住牆腳掠返去，照出幕布後面一排等緊出場嘅鞋。」\n\n**拋畀玩家：** 團用改編：低年班影戲綵排，老師借咗個只收舞台燈光嘅仿製品畀你哋。道具組要摸黑換景，但有同學靠側燈先睇得清級樓梯。你哋可以留住側燈，搬塊屏風遮住漏到台前嘅光，但大件道具要兜路；亦可以等換景嘅人全部落咗樓梯先收光，留返原本嘅走位，但演出中間要多一段過場頂住。\n\n來源：[Harry Potter Lexicon｜Deluminator](https://www.hp-lexicon.org/thing/put-outer/)",
+      "excerpt": "熄燈器（Deluminator）細細件，似個打火機。撳一下，佢可以將燈光收埋；再撳，光球就會飛返去，重新點亮原來嗰啲燈。最好玩嘅地方係：光唔係冇咗，只係暫時唔喺盞燈度。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/put-outer/"
+      ]
+    },
+    {
+      "id": "card-ef94333ebba6f88a0b609ed7",
+      "name": "部電腦喺屋企好地地，一返學就亂碼",
+      "originalTitle": "研究卡｜部電腦喺屋企好地地，一返學就亂碼",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜部電腦喺屋企好地地，一返學就亂碼**\n\n**呢個設定：** Hogwarts 一帶魔法太多，麻瓜嘅電腦、雷達同竊聽器之類會失靈。唔係冇插蘇咁簡單：就算部機有電，平時行得好地地嘅程式，入到城堡都未必用得着。\n\n**你可以咁描述：**「你撳低空白鍵。畫面入面個小人冇跳，反而向後行咗兩步。跟住成個迷宮變成一格格綠色方塊，只剩右上角個計時器仲喺度數。」\n\n**拋畀玩家：** 團用改編：低年班開放日就快開始，有同學帶咗部舊手提電腦返嚟，想畀大家玩佢同屋企人一齊整嘅迷宮。你哋可以用方格紙同棋子照樣開檔，搵同學扮巡邏守衛，但要即場諗點樣公平計時；亦可以保留原版，請老師另約一次校外試玩，今日先用草圖講解，代價係頭一批嚟捧場嘅同學未必返得嚟。\n\n來源：[Harry Potter Wiki｜Electricity](https://harrypotter.fandom.com/wiki/Electricity)",
+      "excerpt": "Hogwarts 一帶魔法太多，麻瓜嘅電腦、雷達同竊聽器之類會失靈。唔係冇插蘇咁簡單：就算部機有電，平時行得好地地嘅程式，入到城堡都未必用得着。",
+      "urls": [
+        "https://harrypotter.fandom.com/wiki/Electricity"
+      ]
+    },
+    {
+      "id": "card-1127fb29bf272a920974ef43",
+      "name": "教員室未有人應，門口兩尊石像已經搭嗲",
+      "originalTitle": "研究卡｜教員室未有人應，門口兩尊石像已經搭嗲",
+      "primaryType": "未分類",
+      "tags": [
+        "課室"
+      ],
+      "fullText": "**研究卡｜教員室未有人應，門口兩尊石像已經搭嗲**\n\n**呢個設定：** Hogwarts 教員室門口一左一右企住兩尊石像鬼。學生行埋去想入房，佢哋會開口盤問，仲幾鍾意串人。你話「有急事」，未必有人即刻應門，但兩尊石像就好可能即刻有嘢講。\n\n**你可以咁描述：**「你隻手仲未掂到門，左邊嗰尊石像已經清一清喉嚨。右邊嗰尊慢慢擰過頭，望住你懷裏嗰疊滴緊水嘅畫。」\n\n**拋畀玩家：** 團用改編：課室漏水，窗邊仲晾住成班同學畫咗幾個禮拜嘅星圖。你哋可以攤開濕透嗰張，請石像即刻叫老師，但要講清楚點解你哋小息擅自返咗課室；亦可以先返去搵同學搬畫，保得住未濕嗰批，但頭幾張啲墨已經化開，再遲就睇唔返原本畫咗乜。\n\n來源：[Harry Potter Lexicon｜Hogwarts 教員室](https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-ground-floor/staff-room/)",
+      "excerpt": "Hogwarts 教員室門口一左一右企住兩尊石像鬼。學生行埋去想入房，佢哋會開口盤問，仲幾鍾意串人。你話「有急事」，未必有人即刻應門，但兩尊石像就好可能即刻有嘢講。",
+      "urls": [
+        "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-ground-floor/staff-room/"
       ]
     }
   ]
