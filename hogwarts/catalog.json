@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "editorialNote": "主分類依每張研究卡的焦點，每張只設一個；次標籤可多選。危險、違禁物品同禁忌／黑魔法並不等同。所有「你可以咁描述」「拋畀玩家」「團用改編」均為原研究卡的創作／DM 建議，唔係官方情節或 D&D 官方規則；此頁冇新增規則。蟾蜍依生物主題歸入魔法生物，唔代表每隻蟾蜍都有魔法；Horklump 依原文歸生物而唔係植物。",
   "categories": [
     "物件",
@@ -20,7 +20,7 @@
     "魔法與課程": 4,
     "人物與靈體": 3,
     "植物": 2,
-    "未分類": 178
+    "未分類": 182
   },
   "entries": [
     {
@@ -3546,6 +3546,56 @@
       "excerpt": "Hogwarts 教員室門口一左一右企住兩尊石像鬼。學生行埋去想入房，佢哋會開口盤問，仲幾鍾意串人。你話「有急事」，未必有人即刻應門，但兩尊石像就好可能即刻有嘢講。",
       "urls": [
         "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-ground-floor/staff-room/"
+      ]
+    },
+    {
+      "id": "card-c9db334c5c1da3a1cda1e34b",
+      "name": "熄燈之後，閣樓開始敲水管",
+      "originalTitle": "研究卡｜熄燈之後，閣樓開始敲水管",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜熄燈之後，閣樓開始敲水管**\n\n**呢個設定：** Ghoul 係種周身黏潺潺、哨牙嘅魔法生物，鍾意住喺巫師屋企嘅閣樓或者穀倉。佢哋食蜘蛛同飛蛾，通常唔傷人，不過間中會掟嘢；有一隻仲成日敲水管，樓下想瞓都難。\n\n**你可以咁描述：**「水管『鏗、鏗』兩聲，床頭杯水跟住震。你一推開閣樓塊活門，入面即刻靜晒，淨係聽到有嘢喺度嚼。」\n\n**拋畀玩家：** 團用改編：低年級宿舍連續幾晚有人瞓唔着，有同學聽朝就想搵管理員封咗閣樓。你哋可以喺閣樓放個裝厚布嘅木箱，畀 Ghoul 有嘢掟又唔會嘈醒人，不過今晚要留低睇吓佢肯唔肯用；亦可以請管理員開間空置嘅工具房，用飛蛾引佢搬過去，但要同用開工具房嘅園藝組商量點樣共用。\n\n來源：[Harry Potter Lexicon｜Ghoul](https://www.hp-lexicon.org/creature/large-magical-beasts/ghoul/)",
+      "excerpt": "Ghoul 係種周身黏潺潺、哨牙嘅魔法生物，鍾意住喺巫師屋企嘅閣樓或者穀倉。佢哋食蜘蛛同飛蛾，通常唔傷人，不過間中會掟嘢；有一隻仲成日敲水管，樓下想瞓都難。",
+      "urls": [
+        "https://www.hp-lexicon.org/creature/large-magical-beasts/ghoul/"
+      ]
+    },
+    {
+      "id": "card-6cebf846c8150abdf6af19d3",
+      "name": "差一筆，守門變拍檔",
+      "originalTitle": "研究卡｜差一筆，守門變拍檔",
+      "primaryType": "未分類",
+      "tags": [
+        "功課"
+      ],
+      "fullText": "**研究卡｜差一筆，守門變拍檔**\n\n**呢個設定：** 古代符文（Ancient Runes）係幾百年前巫師用嘅文字。Hogwarts 呢科有唔少功課係將符文譯成現代英文；兩個名好似嘅符文 `ehwaz` 同 `eihwaz`，一個解「合作」，一個解「防禦」，睇錯就成句變晒。\n\n**你可以咁描述：**「你用拇指抹走石門框上嘅粉筆灰。嗰一撇去到裂紋就斷咗，過咗條裂紋，又好似仲有短短一截。」\n\n**拋畀玩家：** 團用改編：兩個學會約好放學後用同一間活動室，一邊話門框刻住「兩會共用」，另一邊話係「輪值守門」，今日輪到自己話事。你哋可以拓印搵高年級生對字典，趕得切就有憑據，但兩邊都要等；亦可以先借隔籬空房，提議今晚各用一間，唔使取消活動，不過要有人孭住道具跑多兩趟。\n\n來源：[Harry Potter Lexicon｜Ancient Runes](https://www.hp-lexicon.org/thing/ancient-runes/)",
+      "excerpt": "古代符文（Ancient Runes）係幾百年前巫師用嘅文字。Hogwarts 呢科有唔少功課係將符文譯成現代英文；兩個名好似嘅符文 `ehwaz` 同 `eihwaz`，一個解「合作」，一個解「防禦」，睇錯就成句變晒。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/ancient-runes/"
+      ]
+    },
+    {
+      "id": "card-d67457ef8dd57c6f17765b7d",
+      "name": "同樣係口吐泡泡，點解要上唔同樓層？",
+      "originalTitle": "研究卡｜同樣係口吐泡泡，點解要上唔同樓層？",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜同樣係口吐泡泡，點解要上唔同樓層？**\n\n**呢個設定：** 倫敦嘅聖蒙果魔法醫院（St. Mungo’s）按出事原因分病房：魔杖失靈歸地下嘅魔法物件意外部，飲錯魔藥去三樓，中錯咒就去四樓。同一個症狀，單睇個樣未必知要去邊。\n\n**你可以咁描述：**「候診室張木櫈一坐低就吱吱響。隔籬個同學想講『我冇事』，先吐咗三粒泡泡；最細嗰粒飄過櫃檯，啪一聲爆咗。」\n\n**拋畀玩家：** 團用改編：低年級同學喺試飲自製汽水嗰陣，枱邊啱啱有人練咒。佢記得第一粒泡係幾時冒出嚟，但唔想喺成個候診室面前講邊個偷偷練習。你哋可以陪佢請接待女巫借一步講，等治療師早啲聽到完整經過；亦可以留一個人陪佢，其他人返學校搵杯底嘅殘渣同目擊者，等治療師唔使淨靠口供判斷，但證據會遲啲先到。\n\n來源：[Harry Potter Lexicon｜聖蒙果魔法醫院](https://www.hp-lexicon.org/place/great-britain-united-kingdom/england/london/st-mungos-hospital/)",
+      "excerpt": "倫敦嘅聖蒙果魔法醫院（St. Mungo’s）按出事原因分病房：魔杖失靈歸地下嘅魔法物件意外部，飲錯魔藥去三樓，中錯咒就去四樓。同一個症狀，單睇個樣未必知要去邊。",
+      "urls": [
+        "https://www.hp-lexicon.org/place/great-britain-united-kingdom/england/london/st-mungos-hospital/"
+      ]
+    },
+    {
+      "id": "card-238baaaecff8025437fabc33",
+      "name": "個坩堝冇人用，點解仲有嘢開餐？",
+      "originalTitle": "研究卡｜個坩堝冇人用，點解仲有嘢開餐？",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜個坩堝冇人用，點解仲有嘢開餐？**\n\n**呢個設定：** Chizpurfle 係一種細到似粒芝麻嘅魔法寄生蟲，個樣似蟹，會匿喺某啲魔法生物嘅毛或者羽毛入面。入到巫師屋企，佢哋會啃魔法物件，連坩堝底剩低嗰幾滴魔藥都唔放過。\n\n**你可以咁描述：**「你揭開借返嚟嘅坩堝蓋，一陣酸甜味飄上嚟。煲底黐住一圈紫色藥漬——唔係藥漬郁，係幾粒有鉗嘅黑點沿住邊一路食。」\n\n**拋畀玩家：** 團用改編：離魔藥課交作品仲有一刻鐘，黑點已經爬到煲沿，隔籬就係全班共用嘅器材架。你哋可以用一隻留有藥渣嘅舊煲引開佢哋，保住器材，但要有人睇實個誘餌，未必趕得切交作品；亦可以即刻請老師封起器材架，唔畀蟲散開，但成班要停手，等老師逐件檢查。\n\n來源：[Harry Potter Lexicon｜Chizpurfle](https://www.hp-lexicon.org/creature/magical-pests/chizpurfle/)",
+      "excerpt": "Chizpurfle 係一種細到似粒芝麻嘅魔法寄生蟲，個樣似蟹，會匿喺某啲魔法生物嘅毛或者羽毛入面。入到巫師屋企，佢哋會啃魔法物件，連坩堝底剩低嗰幾滴魔藥都唔放過。",
+      "urls": [
+        "https://www.hp-lexicon.org/creature/magical-pests/chizpurfle/"
       ]
     }
   ]
