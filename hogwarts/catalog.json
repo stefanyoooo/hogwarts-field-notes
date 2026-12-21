@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "editorialNote": "主分類依每張研究卡的焦點，每張只設一個；次標籤可多選。危險、違禁物品同禁忌／黑魔法並不等同。所有「你可以咁描述」「拋畀玩家」「團用改編」均為原研究卡的創作／DM 建議，唔係官方情節或 D&D 官方規則；此頁冇新增規則。蟾蜍依生物主題歸入魔法生物，唔代表每隻蟾蜍都有魔法；Horklump 依原文歸生物而唔係植物。",
   "categories": [
     "物件",
@@ -20,7 +20,7 @@
     "魔法與課程": 4,
     "人物與靈體": 3,
     "植物": 2,
-    "未分類": 201
+    "未分類": 204
   },
   "entries": [
     {
@@ -3842,6 +3842,44 @@
       "excerpt": "魁地奇用嚟射門嘅紅色快浮（Quaffle），曾經只係一個普通皮球。後來有位女巫嫌球員成日要飛落地執波太麻煩，就施咗魔法，令個波喺空氣中跌落嚟嘅速度，慢到好似喺水入面下沉咁。",
       "urls": [
         "https://www.hp-lexicon.org/thing/quaffle/"
+      ]
+    },
+    {
+      "id": "card-f7013b09255a4f200833aea4",
+      "name": "養呢隻雀，每個月都要記得幫佢禁聲",
+      "originalTitle": "研究卡｜養呢隻雀，每個月都要記得幫佢禁聲",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜養呢隻雀，每個月都要記得幫佢禁聲**\n\n**呢個設定：** Fwooper 係一種歌聲會令人發瘋嘅魔法鳥。所以出售之前，必須先對佢施展禁聲咒（Silencing Charm）。麻煩在於，呢個咒語每個月都要重新施展一次。\n\n**你可以咁描述：**「籠入面隻雀挺起胸膛，張開個嘴，一直唱得好投入。你聽唔到半點聲音，直到突然傳嚟一粒清脆嘅高音。」\n\n**拋畀玩家：** 團用改編：學校借返嚟做展覽嘅 Fwooper，籠底張紀錄卡顯示上次施咒已經係一個月前。偏偏隔籬班就快入場。你哋可以立即疏散同學，搵教授補咒，但展覽要暫停；又可以戴上草藥堂用嘅隔音耳罩，將鳥籠搬去空房，途中就只能靠手勢溝通。\n\n來源：[Harry Potter Lexicon｜Silencing Charm](https://www.hp-lexicon.org/magic/silencing-charm/)",
+      "excerpt": "Fwooper 係一種歌聲會令人發瘋嘅魔法鳥。所以出售之前，必須先對佢施展禁聲咒（Silencing Charm）。麻煩在於，呢個咒語每個月都要重新施展一次。",
+      "urls": [
+        "https://www.hp-lexicon.org/magic/silencing-charm/"
+      ]
+    },
+    {
+      "id": "card-4368325eaae446229c7e2e37",
+      "name": "個樽整得返，入面嘅魔藥就冇喇",
+      "originalTitle": "研究卡｜個樽整得返，入面嘅魔藥就冇喇",
+      "primaryType": "未分類",
+      "tags": [
+        "功課"
+      ],
+      "fullText": "**研究卡｜個樽整得返，入面嘅魔藥就冇喇**\n\n**呢個設定：** 修復咒（Reparo）可以將打碎咗嘅物件重新拼好，但有個好容易令人忽略嘅限制：就算個容器完好如初，倒瀉咗嘅液體都唔會自動返入去。\n\n**你可以咁描述：**「地下幾十塊玻璃碎片突然騰空而起，叮叮噹噹咁拼返成一個樽，連條裂紋都搵唔到。不過，你對鞋仲浸喺一灘紫色藥水入面。」\n\n**拋畀玩家：** 團用改編：魔藥堂就快交功課，同組同學竟然打爛咗大家花咗成堂煮嘅唯一一樽成品。你哋可以試下用過濾紙回收藥水，但唔知地下有冇其他魔藥殘留；又可以同隔籬組商量分少少成品，代價係下次要幫佢哋處理成桶鼻涕蟲。當然，亦可以老老實實拎住個空樽去見教授。\n\n來源：[Harry Potter Lexicon｜Mending Charm](https://www.hp-lexicon.org/magic/mending-charm/)",
+      "excerpt": "修復咒（Reparo）可以將打碎咗嘅物件重新拼好，但有個好容易令人忽略嘅限制：就算個容器完好如初，倒瀉咗嘅液體都唔會自動返入去。",
+      "urls": [
+        "https://www.hp-lexicon.org/magic/mending-charm/"
+      ]
+    },
+    {
+      "id": "card-e28ba94424e7f578838f10aa",
+      "name": "敲錯門，成身都係醋",
+      "originalTitle": "研究卡｜敲錯門，成身都係醋",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜敲錯門，成身都係醋**\n\n**呢個設定：** 赫夫帕夫（Hufflepuff）交誼廳嘅入口藏喺一堆大木桶之中。學生要揀啱指定嘅木桶，再按照創辦人「Helga Hufflepuff」個名嘅節奏敲打。敲錯桶或者敲錯次數，就會有一桶醋淋到你由頭濕到落腳。\n\n**你可以咁描述：**「走廊盡頭傳嚟一陣濃烈嘅酸味。一個一年級生企喺木桶前面，頭髮仲滴緊水，手上張羊皮紙已經濕到爛晒。佢望住你哋，伸出三隻手指：『第三次喇。』」\n\n**拋畀玩家：** 團用改編：呢位新生記得敲邊個桶，但完全捉唔到節奏。你哋可以將創辦人個名編成一首容易記嘅歌，等佢以後自己都入到去；又可以陪佢等高年級生返嚟示範，不過就可能趕唔切去食晚餐。或者，有冇人願意親手試一次？\n\n來源：[Harry Potter Lexicon｜Hufflepuff Common Room](https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/dungeons/hufflepuff-common-room/)",
+      "excerpt": "赫夫帕夫（Hufflepuff）交誼廳嘅入口藏喺一堆大木桶之中。學生要揀啱指定嘅木桶，再按照創辦人「Helga Hufflepuff」個名嘅節奏敲打。敲錯桶或者敲錯次數，就會有一桶醋淋到你由頭濕到落腳。",
+      "urls": [
+        "https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/dungeons/hufflepuff-common-room/"
       ]
     }
   ]
