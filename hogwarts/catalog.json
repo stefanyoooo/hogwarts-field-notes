@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "editorialNote": "主分類依每張研究卡的焦點，每張只設一個；次標籤可多選。危險、違禁物品同禁忌／黑魔法並不等同。所有「你可以咁描述」「拋畀玩家」「團用改編」均為原研究卡的創作／DM 建議，唔係官方情節或 D&D 官方規則；此頁冇新增規則。蟾蜍依生物主題歸入魔法生物，唔代表每隻蟾蜍都有魔法；Horklump 依原文歸生物而唔係植物。",
   "categories": [
     "物件",
@@ -20,7 +20,7 @@
     "魔法與課程": 4,
     "人物與靈體": 3,
     "植物": 2,
-    "未分類": 205
+    "未分類": 207
   },
   "entries": [
     {
@@ -3904,6 +3904,30 @@
       "excerpt": "Murtlap 係一種外形似老鼠嘅魔法生物，背脊長住一簇好似海葵嘅觸鬚。將觸鬚醃製之後，可以增強對詛咒嘅抵抗力，製成藥液仲可以舒緩傷口痛楚。佢平時食蝦蟹，不過踩親佢，佢就會反擊。",
       "urls": [
         "https://www.hp-lexicon.org/creature/small-magical-creatures/murtlap/"
+      ]
+    },
+    {
+      "id": "card-b159647fef34e03a8bd372d5",
+      "name": "將個頭浸落水，先聽得明對方講乜",
+      "originalTitle": "研究卡｜將個頭浸落水，先聽得明對方講乜",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜將個頭浸落水，先聽得明對方講乜**\n\n**呢個設定：** Hogwarts 黑湖入面住着一群人魚（Merpeople），佢哋有自己嘅語言、社會同音樂文化。最有趣嘅係，佢哋把聲喺水面聽落係刺耳嘅尖叫聲，但去到水底，就可以聽得明佢哋講乜。\n\n**你可以咁描述：**「湖邊有條深綠色長髮嘅人魚，雙手搭住碼頭，不停向你尖叫。你試吓將隻耳仔浸落水，突然聽到一把沙啞嘅聲音：『我已經講咗四次喇！』」\n\n**拋畀玩家：** 團用改編：人魚想搵幾個學生幫手，將一場水底音樂會介紹畀岸上嘅同學。你哋可以邀請大家一齊趴喺碼頭聽歌，不過要說服怕水嘅同學參加；又或者研究點樣用魔法將水底嘅聲音帶上岸，但人魚堅持要先試聽，唔准走音。\n\n來源：[Harry Potter Lexicon｜Merpeople](https://www.hp-lexicon.org/creature/sentient/merpeople/)",
+      "excerpt": "Hogwarts 黑湖入面住着一群人魚（Merpeople），佢哋有自己嘅語言、社會同音樂文化。最有趣嘅係，佢哋把聲喺水面聽落係刺耳嘅尖叫聲，但去到水底，就可以聽得明佢哋講乜。",
+      "urls": [
+        "https://www.hp-lexicon.org/creature/sentient/merpeople/"
+      ]
+    },
+    {
+      "id": "card-a77ff3e77c527cc55bce1c07",
+      "name": "落咗成晚雪，張地氈仲係乾嘅",
+      "originalTitle": "研究卡｜落咗成晚雪，張地氈仲係乾嘅",
+      "primaryType": "未分類",
+      "tags": [],
+      "fullText": "**研究卡｜落咗成晚雪，張地氈仲係乾嘅**\n\n**呢個設定：** Hogwarts 聖誕節期間，禮堂天花板會飄落一片片魔法雪（Enchanted Snow）。同真雪唔同，呢種雪摸落係暖嘅，而且乾爽，可以成堆鋪喺地氈上面做裝飾。\n\n**你可以咁描述：**「一片雪花跌咗落你條頸度。你縮一縮膊頭，先發現嗰種感覺似啱啱曬完太陽嘅棉被。隔籬個同學已經將成個頭埋咗入雪堆。」\n\n**拋畀玩家：** 團用改編：一班一年級生偷偷運咗幾桶真雪入禮堂，想同大家打雪仗。偏偏有同學將全班嘅聖誕禮物埋咗喺雪堆入面。你哋可以逐堆用手摸，分辨邊啲雪要清走，但時間未必夠；又或者即刻挖晒啲禮物出嚟，代價係大家精心準備嘅尋寶遊戲要重新設計。\n\n來源：[Harry Potter Lexicon｜Enchanted Snow](https://www.hp-lexicon.org/thing/enchanted-snow/)",
+      "excerpt": "Hogwarts 聖誕節期間，禮堂天花板會飄落一片片魔法雪（Enchanted Snow）。同真雪唔同，呢種雪摸落係暖嘅，而且乾爽，可以成堆鋪喺地氈上面做裝飾。",
+      "urls": [
+        "https://www.hp-lexicon.org/thing/enchanted-snow/"
       ]
     }
   ]
